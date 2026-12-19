@@ -103,15 +103,15 @@ http://localhost:3000
 
 ### GET Profile by ID
 
-![GET profile by ID in Postman](screenshots/get.png)
+![GET profile](screenshots/get.png)
 
 ### PUT Update Profile
 
-![PUT profile update in Postman](screenshots/put.png)
+![PUT profile](screenshots/put.png)
 
 ### DELETE Profile
 
-![DELETE profile in Postman](screenshots/delete.png)
+![DELETE profile](screenshots/delete.png)
 
 ## Summary
 

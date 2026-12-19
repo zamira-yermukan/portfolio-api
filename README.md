@@ -103,15 +103,15 @@ http://localhost:3000
 
 ### GET Profile by ID
 
-![GET profile](screenshots/get.png)
+![GET profile](get.png)
 
 ### PUT Update Profile
 
-![PUT profile](screenshots/put.png)
+![PUT profile](put.png)
 
 ### DELETE Profile
 
-![DELETE profile](screenshots/delete.png)
+![DELETE profile](delete.png)
 
 ## Summary
 
